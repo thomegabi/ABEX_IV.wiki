@@ -25,8 +25,7 @@ src=https://github.com/thomegabi/ABEX_IV/blob/main/Mapa%20de%20StakeHolders.png 
 <b> ---- Contexto ---- </b>
 </p>
 
-<img
-src=https://github.com/thomegabi/ABEX_IV/blob/main/Contexto.png />
+[Contexto](https://docs.google.com/presentation/d/1PAwbF9NCLtE-2C-gl6F8fbeWGCqY2d9y/edit?usp=drive_link&ouid=114358262556433323237&rtpof=true&sd=true)
 
 <p align="center">
 <b> ---- Empatia ---- </b>
