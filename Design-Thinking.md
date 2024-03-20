@@ -17,7 +17,7 @@ height="85"/>
 # MAPA DE STAKEHOLDERS
 Cliente: [Força Tarefa Cidadã](https://osbrasil.org.br/forcatarefa/)
 
-Usuário Protótipo: Carlos Auberto
+Usuário Protótipo: Cidadão de classe média 
 
 Ambiente Interno: [Força Tarefa Cidadã](https://osbrasil.org.br/forcatarefa/) / [Observatório Social do Brasil Chapecó](https://chapeco.osbrasil.org.br)
 
