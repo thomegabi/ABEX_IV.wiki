@@ -15,7 +15,16 @@ height="85"/>
 
 
 # MAPA DE STAKEHOLDERS
-Usuário protótipo: Carlos Auberto
+Cliente: Força Tarefa Cidadã
+
+Usuário Protótipo: Carlos Auberto
+
+Ambiente Interno: Força Tarefa Cidadã/ [Observatório Social do Brasil Chapecó](https://chapeco.osbrasil.org.br)
+
+Ambiente Externo: Sociedade Geral
+
+Macroambiente: Servidores Públicos
+
 
 
 # Definições de Insight
