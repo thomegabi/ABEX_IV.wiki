@@ -19,7 +19,7 @@ Cliente: Força Tarefa Cidadã
 
 Usuário Protótipo: Carlos Auberto
 
-Ambiente Interno: Força Tarefa Cidadã/ [Observatório Social do Brasil Chapecó](https://chapeco.osbrasil.org.br)
+Ambiente Interno: [Força Tarefa Cidadã](https://osbrasil.org.br/forcatarefa/)/ [Observatório Social do Brasil Chapecó](https://chapeco.osbrasil.org.br)
 
 Ambiente Externo: Sociedade Geral
 
