@@ -15,32 +15,13 @@ height="85"/>
 
 
 # MAPA DE STAKEHOLDERS
+Usuário protótipo: Carlos Auberto
 
-
-<img
-src=https://github.com/thomegabi/ABEX_IV/blob/main/Mapa%20de%20StakeHolders.png />
 
 # Definições de Insight
-<p align="center">
-<b> ---- Contexto ---- </b>
-</p>
 
-[Contexto](https://docs.google.com/presentation/d/1PAwbF9NCLtE-2C-gl6F8fbeWGCqY2d9y/edit?usp=drive_link&ouid=114358262556433323237&rtpof=true&sd=true)
+[Contexto](https://docs.google.com/presentation/d/16Ozf6a33YOeAx6c6LHd4OKyXAEBuNI5vsUbIC8oUWzs/edit?usp=drive_link)
+[Mercado](https://docs.google.com/presentation/d/1CY2z-HU3nooRGzz4R5gXZFps_Q8kiQxgh0NFcyAGcPg/edit?usp=drive_link)
+[Empatia](https://docs.google.com/presentation/d/16Ozf6a33YOeAx6c6LHd4OKyXAEBuNI5vsUbIC8oUWzs/edit?usp=drive_link)
+[Observação](https://docs.google.com/presentation/d/1z5xSHhBVeUUjLgUYavDzU2QhtJ6Gx8pSw9azdDqjKMU/edit?usp=drive_link)
 
-<p align="center">
-<b> ---- Empatia ---- </b>
-</p>
-<img
-src=https://github.com/thomegabi/ABEX_IV/blob/main/Empatia.png />
-
-<p align="center">
-<b> ---- Mercado ---- </b>
-</p>
-<img
-src=https://github.com/thomegabi/ABEX_IV/blob/main/Mercado.png />
-
-<p align="center">
-<b> ---- Observação ---- </b>
-</p>
-<img
-src=https://github.com/thomegabi/ABEX_IV/blob/main/Observa%C3%A7%C3%A3o.png />
