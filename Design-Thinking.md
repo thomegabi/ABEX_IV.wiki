@@ -15,7 +15,7 @@ height="85"/>
 
 
 # MAPA DE STAKEHOLDERS
-* Cliente: [Força Tarefa Cidadã](https://osbrasil.org.br/forcatarefa/)
+* <b Cliente: /b> [Força Tarefa Cidadã](https://osbrasil.org.br/forcatarefa/)
 
 * Usuário Protótipo: Cidadão de classe média 
 
