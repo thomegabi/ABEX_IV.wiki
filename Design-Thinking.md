@@ -17,23 +17,23 @@ height="85"/>
 # MAPA DE STAKEHOLDERS
 * Cliente: [Força Tarefa Cidadã](https://osbrasil.org.br/forcatarefa/)
 
-Usuário Protótipo: Cidadão de classe média 
+* Usuário Protótipo: Cidadão de classe média 
 
-Ambiente Interno: [Força Tarefa Cidadã](https://osbrasil.org.br/forcatarefa/) / [Observatório Social do Brasil Chapecó](https://chapeco.osbrasil.org.br)
+* Ambiente Interno: [Força Tarefa Cidadã](https://osbrasil.org.br/forcatarefa/) / [Observatório Social do Brasil Chapecó](https://chapeco.osbrasil.org.br)
 
-Ambiente Externo: Sociedade Geral
+* Ambiente Externo: Sociedade Geral
 
-Macroambiente: Servidores Públicos
+* Macroambiente: Servidores Públicos
 
 
 
 # Definições de Insight
 
-[Contexto](https://docs.google.com/presentation/d/1mtF2Fro_-i2PCuyGhBgX5uNKc-ZnEKyB72qQxBo5KGc/edit?usp=drive_link)
+* [Contexto](https://docs.google.com/presentation/d/1mtF2Fro_-i2PCuyGhBgX5uNKc-ZnEKyB72qQxBo5KGc/edit?usp=drive_link)
 
-[Mercado](https://docs.google.com/presentation/d/1CY2z-HU3nooRGzz4R5gXZFps_Q8kiQxgh0NFcyAGcPg/edit?usp=drive_link)
+* [Mercado](https://docs.google.com/presentation/d/1CY2z-HU3nooRGzz4R5gXZFps_Q8kiQxgh0NFcyAGcPg/edit?usp=drive_link)
 
-[Empatia](https://docs.google.com/presentation/d/16Ozf6a33YOeAx6c6LHd4OKyXAEBuNI5vsUbIC8oUWzs/edit?usp=drive_link)
+* [Empatia](https://docs.google.com/presentation/d/16Ozf6a33YOeAx6c6LHd4OKyXAEBuNI5vsUbIC8oUWzs/edit?usp=drive_link)
 
-[Observação](https://docs.google.com/presentation/d/1z5xSHhBVeUUjLgUYavDzU2QhtJ6Gx8pSw9azdDqjKMU/edit?usp=drive_link)
+* [Observação](https://docs.google.com/presentation/d/1z5xSHhBVeUUjLgUYavDzU2QhtJ6Gx8pSw9azdDqjKMU/edit?usp=drive_link)
 
