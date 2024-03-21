@@ -3,10 +3,13 @@ SOFTWARE DE FILTRAGEM DE INFORMAÇÃO
 EQUIPE: RAFAEL VARGAS E GABRIEL THOMÉ
 
 Chapecó, 21 de março de 2024
+-------------------------------------
 
 1. Introdução
+_____________________________________
 
 1.1 Resumo do Projeto
+_____________________________________
  - Um software voltado para que a sociedade consiga ter acesso de forma simples sobre para onde é enviado seus impostos.
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
