@@ -6,12 +6,9 @@ Chapecó, 21 de março de 2024
 -------------------------------------
 
 1. Introdução
-_____________________________________
 
 1.1 Resumo do Projeto
-_____________________________________
  - Um software voltado para que a sociedade consiga ter acesso de forma simples sobre para onde é enviado seus impostos.
---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 1.1.1 Descrição Textual
  - SOFTWARE DE FILTRAGEM DE INFORMAÇÃO - SFI. O sistema inicia quando o usuário inicia nosso aplicativo/software e informa os dados requisitados pelo software, a partir dai o usuário tem acesso a informação que requisitar.
