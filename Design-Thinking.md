@@ -17,13 +17,13 @@ height="85"/>
 # MAPA DE STAKEHOLDERS
 * <b> Cliente: </b> [Força Tarefa Cidadã](https://osbrasil.org.br/forcatarefa/)
 
-* <b>Usuário Protótipo:</b> Cidadão de classe média 
+* <b>Usuário Protótipo:</b> Cidadão 
 
 * <b>Ambiente Interno:</b> [Força Tarefa Cidadã](https://osbrasil.org.br/forcatarefa/) / [Observatório Social do Brasil Chapecó](https://chapeco.osbrasil.org.br)
 
 * <b>Ambiente Externo:</b> Sociedade Geral
 
-* <b>Macroambiente:</b> Servidores Públicos
+* <b>Macroambiente:</b> Mercado
 
 
 
