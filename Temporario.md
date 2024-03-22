@@ -1,29 +1,29 @@
                                        
-<tbody style="width: 25%; border: 2px solid black;">
-        <tr>
-            <td>
-             <img
-               src=https://github.com/radamesp7/UnoEngenharia-I-2023/blob/main/BRASAO_UNO_AZUL.png align=right
-             width="70"
-             height="85" />
-            </td>
-        </tr>
-        <tr>
-  </tbody> 
+<tbody style=&quot;width: 25%; border: 2px solid black;>
+<tr>
+<td>
+<img
+src=https://github.com/thomegabi/ABEX_IV/blob/main/BRASAO_UNO_AZUL.png align=right
+width="70"
+height="85"/>
+</td>
+</td>
+<tr>
+</tbody>
 
 # UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ 
 # ESCOLA POLITÉCNICA
 
 
 
-# Título:  _**"SISTEMA DE COMPRA DE MATÉRIA PRIMA - SCMP - Sistema de Compra de Lanches - SCL"**_
+# Título:  _**"SOFTWARE DE FILTRAGEM DE INFORMAÇÃO - SFI/IFS"**_
 
 ## Equipe (engenheiro e desenvolvedores):
 		
-   **Prof. Radamés Pereira**
+   **RAFAEL VARGAS E GABRIEL THOMÉ**
 
 	
-### Chapecó, 09 de outubro de 2023.
+### Chapecó, 21 de março de 2024.
 
 ***
 
@@ -31,60 +31,30 @@
 # 1. Introdução
 ## 1.1	Resumo do Projeto (Descrição textual)
 ```diff
-- Descreve-se aqui o sistema a ser desenvolvido.
+- Um software voltado para que a sociedade consiga ter acesso de forma simples sobre para onde é enviado seus impostos.
 ```
 
 **1.1.1 Descrição Textual.**
 
-SISTEMA DE COMPRA DE MATÉRIA PRIMA - SCMP e Sistema de compra de lanche-scl:
-O sistema inicia quando o cliente se aproxima do balcão e solicita um lanche que consta no cardápio. O caixa informa o valor. O cliente paga ao caixa o valor correspondente e aguarda a entrega.  O caixa envia o pedido à cozinha que prepara o lanche e posteriormente entrega ao cliente chamando pelo seu nome. 
+SOFTWARE DE FILTRAGEM DE INFORMAÇÃO - SFI/IFS. O sistema inicia quando o usuário inicia nosso aplicativo/software e informa os dados requisitados pelo software, a partir dai o usuário tem acesso a informação que requisitar.
 
-**1.1.2 Características gerais do "Sistema de Compra de Matéria Prima - SCMP e Sistema de Compra de Lanches - SCL":**
+**1.1.2 Características gerais do "Software de filtragem de informação - SFI/IFS ":**
 
- O sistema procurará fornecer uma solução abrangente para otimizar o processo de compra, atendimento e entrega de lanches em um estabelecimento. Isso visa melhorar a experiência do cliente, bem como a eficiência operacional interna. O sistema será projetado para servir como uma ferramenta valiosa tanto para os clientes finais quanto para os funcionários do estabelecimento.
+ O sistema procurará fornecer uma solução para otimizar e fornecer acesso facilitado para a população sobre as informações de envio dos impostos por parte dos órgãos governamentais. O sistema será projetado para servir como uma ferramenta valiosa para os usuários.
 
- Alguns dos clientes envolvidos neste sistema são os próprios clientes finais que frequentam o estabelecimento. Eles desempenham um papel crucial no processo de compra. O sistema será projetado para atender às necessidades de uma ampla gama de clientes, desde aqueles com conhecimento básico de tecnologia até os mais proficientes. Isso garante que a experiência de compra seja acessível e agradável para todos.
-
- Os objetivos estabelecidos para o SCMP são multifacetados e visam aprimorar diversos aspectos. Primeiramente, o sistema irá procurar melhoria na eficiência e precisão do atendimento ao cliente, reduzindo erros e diminuindo o tempo de espera. Além disso, facilitará na escolha de lanches por parte dos clientes e simplificará o processo de pedido e pagamento. A otimização da comunicação entre atendentes, caixa, cozinheiro e cliente será uma prioridade. O sistema também integrará perfeitamente a cozinha para garantir uma entrega rápida e eficiente e permitir que os clientes acompanhem o status de seus pedidos.
-
- No que diz respeito às funções do sistema, ele desempenhará um papel central na realização dos objetivos mencionados anteriormente. Isso inclui a consulta do cardápio, a facilitação do pedido e pagamento, a comunicação interna, a integração com a cozinha e o acompanhamento do status do pedido. Além disso, o sistema registrará informações essenciais de compra de matéria-prima para os lanches, proporcionando uma visão abrangente das operações.
-
- Por fim, os atributos não funcionais envolvem velocidade de resposta das interfaces para garantir que a experiência do usuário seja ágil. O modelo de persistência de dados, como sistemas de gerenciamento de banco de dados, armazenará informações críticas. Além disso, as restrições de design, incluindo regulamentações legais como a Lei Geral de Proteção de Dados serão respeitadas. A usabilidade, confiabilidade, segurança e eficiência são atributos de qualidade que devem ser mantidos para garantir a satisfação dos usuários e o sucesso geral do sistema.
-
- O projeto "SISTEMA DE COMPRA DE MATÉRIA PRIMA - SCMP" é uma iniciativa abrangente que visa melhorar a experiência dos seus usuários e a eficiência operacional por meio de funções bem definidas e requisitos funcionais e não funcionais cuidadosamente considerados. Com os objetivos estabelecidos e os usuários em mente, este sistema promete ser uma solução valiosa para a organização como um todo.
-
-
+ Os objetivos estabelecidos para o SFI/IFS visam aprimorar diversos aspectos. O sistema procura trazer a informação ao usuário.
  
 ## 1.2	Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
 ```diff
-- Descreve-se aqui uma primeira visão das tecnologias para desenvolvimento do projeto de software.
+- 
 ```
 
-Uma combinação de Python, JavaScript e Ruby on Rails para desenvolver aplicativo web abrangente e escalável. 
-
 **Hardware necessário:**
-Um computador com capacidade de 16 a 32 GB de RAM, 256GB de SSD, I7, com Acesso a Internet e a virtualuização AWS.
 
-Python:
->    IDE: Visual Studio Code ou Jupyter Notebook.
->    Frameworks: Django, para desenvolvimento web.
->    Gerenciador de pacotes: pip e virtualenv para gerenciar dependências e ambientes virtuais.
->    Banco de dados: MySQL para produção.
 
-**JavaScript:**
->    IDE: Visual Studio Code.
->    Frameworks: React para desenvolvimento de interfaces de usuário interativas.
->    Gerenciador de pacotes: npm (Node Package Manager) para gerenciar dependências.
->    Banco de dados: MySQL.
-
-**Ruby on Rails:**
->    IDE: RubyMine e Visual Studio Code.
->    Framework: Ruby on Rails para desenvolvimento web.
->    Gerenciador de pacotes: Bundler para gerenciar as dependências do projeto.
->    Banco de dados: MySQL, para ambiente de produção.
 
 **Desenvolvedor/es:**
-Desenvolvedor Full Stack, Desenvolvedor Mobile, Desenvolvedor de Banco de Dados, Gerente de Projeto, Engenheiro-Arquiteto de Software, Analista de Testes, com único desenvolvedor assumindo estes múltiplos papéis.
+
 
 
 (O equipamento do cliente/usuário do sistema)
@@ -95,26 +65,26 @@ Desenvolvedor Full Stack, Desenvolvedor Mobile, Desenvolvedor de Banco de Dados,
 A plataforma de operação refere-se ao ambiente em que o sistema ou aplicativo é executado no equipamento do cliente ou usuário. 
 Para o sistema de controle de lanches definido anteriormente, abaixo estão exemplos de tecnologias para a operacionalização em diferentes plataformas.
 1. Operação em Computadores:
-> Hardware: Processador Intel Core i5, 8 GB de RAM, disco rígido de 500 GB.
-> Sistema Operacional: Windows 10, macOSX, Ubuntu Linux.
-> Navegador Web: Google Chrome, Mozilla Firefox, Microsoft Edge.
-> Banco de Dados: MySQL.
-> Linguagens de Programação: Python, JavaScript, Ruby.
-> Frameworks e Bibliotecas: Django (Python), React (JavaScript), Ruby on Rails (Ruby).
+> Hardware:  <br>
+> Sistema Operacional: <br>
+> Navegador Web: <br>
+> Banco de Dados: <br>
+> Linguagens de Programação: <br>
+> Frameworks e Bibliotecas: <br>
 2. Operação para Dispositivos Móveis:
-> Hardware: Processador Qualcomm Snapdragon, 4 GB de RAM, armazenamento interno de 64 GB.
-> Sistema Operacional: Android, iOS.
-> Navegador Web: Google Chrome, Safari.
-> Banco de Dados: SQLite.
-> Linguagens de Programação: Python, JavaScript, Ruby.
-> Frameworks e Bibliotecas: Django (Python), React Native (JavaScript), RubyMotion (Ruby).
+> Hardware: <br>
+> Sistema Operacional: <br>
+> Navegador Web: <br>
+> Banco de Dados: <br>
+> Linguagens de Programação: <br>
+> Frameworks e Bibliotecas: <br>
 3. Operação para Servidores Web:
-> Hardware: Servidores em nuvem.
-> Sistema Operacional: Linux Ubuntu Server.
-> Servidor Web: Nginx, Apache.
-> Banco de Dados: MySQL.
-> Linguagens de Programação: Python, JavaScript, Ruby.
-> Frameworks e Bibliotecas: Django (Python), Node.js (JavaScript), Ruby on Rails (Ruby).
+> Hardware: <br>
+> Sistema Operacional: <br>
+> Servidor <br>
+> Banco de Dados: <br>
+> Linguagens de Programação: <br>
+> Frameworks e Bibliotecas: <br>
 A plataforma de operação deve ser suficiente para atender a uma variedade de dispositivos, garantindo a acessibilidade e a usabilidade do sistema para o maior número possível de usuários.
 
 ## 1.4	Definições e siglas (quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
@@ -151,19 +121,7 @@ Número de ordem	Requisito	Detalhes
  
 No geral, o sistema deve fazer:
 
-*  R1.0 Obter o valor faturado no dia.
-*  R1.1 Melhorar a eficiência e a precisão do atendimento ao cliente e reduzir erros e agilizar o tempo de espera dos clientes.
-*  R1.2 Consultar o cardápio de lanches disponíveis, facilitar a escolha dos clientes e agilizar o processo de solicitação.
-*  R1.3 Realizar o pedido e efetuar o pagamento de maneira rápida e conveniente.
-*  R1.4 Otimizar a comunicação entre os atendentes, caixa, cozinheiro e cliente, garantindo que todas as etapas do processo sejam realizadas de forma eficiente e coordenada.
-*  R1.5 Integrar com a cozinha permitindo que o pedido seja enviado e preparado de maneira ágil, garantindo uma entrega rápida e eficiente ao cliente.
-*  R1.6 Permitir que o cliente acompanhe o status do pedido, desde o momento da solicitação até a entrega do lanche.
-*  R1.7 Obter informações de compra de materia prima para os lanches.
-*  R1.8 Proporcionar experiência de compra agradável e eficiente para os clientes.
-*  R1.9 Facilitar o gerenciamento interno do estabelecimento.
-*  R1.10 Controlar o consumo de matéria prima;
-*  R1.11 Conhecer o número de clientes atendidos;
-*  R1.12 Conhecer quantos e quais lanches e bebidas foram entregues.
+*  R1.0 
 
 
 ## 1.7	Características dos usuários (identificação da formação dos usuários para suas especialidades no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
@@ -188,7 +146,7 @@ No geral, o sistema deve fazer:
                 Clientes:
             </td>
             <td style="width: 25%; border: 2px solid black;">
-                Os usuários finais que acessam o sistema para fazer pedidos de lanches. Os clientes terão acesso a funcionalidades específicas do sistema, como visualizar o cardápio, fazer pedidos, acompanhar o status dos pedidos e fazer pagamentos. Os clientes podem usar o sistema com frequência variável, dependendo de sua preferência e necessidade de fazer pedidos de lanches. Podem variar em nível de instrução, desde usuários com nível básico, até usuários com nível de instrução mais elevado. Conhecimento básico sobre o processo de fazer pedidos de lanches, como selecionar itens, personalizar pedidos e acompanhar o status dos pedidos.
+                Os usuários finais que acessam o sistema para...
             </td>
         </tr>
         <tr>
@@ -196,7 +154,7 @@ No geral, o sistema deve fazer:
                 Atendentes/Cozinheiro/as
             </td>
             <td style="width: 25%; border: 2px solid black;">
-                Os funcionários responsáveis por receber os pedidos dos clientes e gerenciar o processo de preparação e entrega dos lanches. Os atendentes terão acesso a funcionalidades adicionais, como confirmar pedidos, atualizar o status dos pedidos e gerenciar o estoque. Os atendentes usarão o sistema de forma contínua durante o horário de trabalho para gerenciar os pedidos e o fluxo de trabalho. Nível de instrução médio ou equivalente. Bom conhecimento do processo de negócio de atendimento de pedidos de lanches e sejam proficientes em informática para realizar suas tarefas diárias.
+                Os funcionários responsáveis por...
             </td>
         </tr>
         <tr>
@@ -204,12 +162,11 @@ No geral, o sistema deve fazer:
                 Caixa(Gerentes)
             </td>
             <td style="width: 25%; border: 2px solid black;">
-                Os responsáveis pela supervisão e administração do sistema, gerenciando o estoque, preços, relatórios e outras tarefas relacionadas. Os gerentes terão permissões mais amplas, podendo acessar todas as funcionalidades do sistema, incluindo a administração de usuários, relatórios e configurações gerais. Os gerentes usarão o sistema regularmente para monitorar as operações, gerar relatórios e tomar decisões relacionadas ao negócio.  Nível de instrução mais elevado, como graduação ou experiência profissional relevante. Proficiência no processo de negócio e proficiência em informática. Amplo conhecimento do processo de negócio, incluindo operações, finanças e relatórios. Devem ter boa proficiência em informática para gerenciar efetivamente o sistema e suas configurações.
+                Os responsáveis pela supervisão e administração do sistema...
             </td>
         </tr>
     </tbody>
 </table>
-
 
 
 ## 1.8	Restrições (Lei Geral de proteção de dados, etc...)
@@ -250,7 +207,8 @@ No geral, o sistema deve fazer:
 - Incluir todos os casos de uso que se pretende implementar em uma liberação. Pode-se incluir ainda: um certo caso de uso e seus relacionamentos, todos os casos de uso para um certo ator.
 ```
 
-<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
+<table style="border-collapse: collapse; width: 100%; color: #000080;">
+    <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
     <thead style="width: 25%; border: 2px solid black;">
         <th style="width: 25%; border: 2px solid black;">
             Diagrama de Casos de Uso
@@ -259,58 +217,26 @@ No geral, o sistema deve fazer:
     <tbody style="width: 25%; border: 2px solid black;">
         <tr>
             <td colspan="2" class="bold-title">
-              <b>DESCRIÇÃO TEXTUAL DOS CASOS DE USO (Ver: 1.1.1 Descrição Textual.)</b>
-SISTEMA DE COMPRA DE MATÉRIA PRIMA - SCMP e Sistema de compra de lanche-scl:
-O sistema inicia quando o cliente se aproxima do balcão e solicita um lanche que consta no cardápio. O caixa informa o valor. O cliente paga ao caixa o valor correspondente e aguarda a entrega.  O caixa envia o pedido à cozinha que prepara o lanche e posteriormente entrega ao cliente chamando pelo seu nome. 
-            </td>
-        </tr>
-
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-                <img src=https://github.com/radamesp7/UnoEngenharia-I-2023/blob/main/usecase.png?raw=true align=middle>
+                <b>DESCRIÇÃO TEXTUAL DOS CASOS DE USO (Ver: 1.1.1 Descrição Textual.)</b><br>
+                SOFTWARE DE FILTRAGEM DE INFORMAÇÃO - SFI/IFS:<br>
+                O sistema inicia quando...
             </td>
         </tr>
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-              @startuml <br>
-                   !theme cloudscape-design <br>
-                   top to bottom direction <br>
-                   !define BACKGROUND_COLOR white <br>
-                   skinparam backgroundColor BACKGROUND_COLOR <br>
-                   actor Atendente as Atend <br>
-                   actor Caixa as Caixa <br>
-                   actor Cliente as Cli <br>
-                   actor Cozinheiro as Cozin <br>
-                   Atend <|-- Caixa #orange;line:orange;line.bold;text:orange <br>
-                   rectangle "SISTEMA DE COMPRA DE MATERIA PRIMA - SCMP" as Sistema #white;line:black;line.bold;text:black; { <br>
-                       usecase "Atender Cliente" as At      <br>
-                       usecase "Consultar Cardápio" as Card    <br>
-                       usecase "Solicitar Lanche" as Sol      <br>
-                       usecase "Aguardar Entrega" as Ag     <br>
-                       usecase "Enviar Pedido\n à Cozinha" as Env  <br>
-                       usecase "Preparar Lanche" as Prep       <br>
-                      usecase "Entregar Lanche" as Ent      <br>
-                   } <br>
-                   Cli  -right-  Sol                             #blue;line:blue;line.bold;text:blue <br>
-                   Cli -right- Card                              #blue;line:blue;line.bold;text:blue <br> 
-                   Cli  -right- Pag                              #blue;line:blue;line.bold;text:blue <br>
-                   Cli  -right-  Ent                             #blue;line:blue;line.bold;text:blue <br>
-                   Cli  -right- Ag                               #blue;line:blue;line.bold;text:blue <br>
-                   (At) <|-- (Ent)                               #orange;line:orange;line.bold;text:orange <br> 
-                   Atend -- At                                   #blue;line:blue;line.bold;text:blue <br>
-                   Caixa -- Pag                                  #blue;line:blue;line.bold;text:blue <br>
-                   Caixa -- Env                                  #blue;line:blue;line.bold;text:blue <br>
-                   Cozin -left- Prep                             #blue;line:blue;line.bold;text:blue <br>
-                   Cozin -left- Ent                              #blue;line:blue;line.bold;text:blue <br>
-                   Env ..> Pag                                   #red;line:red;text:red : <<include>> <br>
-                   Prep ..> Env                                  #red;line:red;text:red : <<include>> <br>
-                   Ent ..> Prep                                  #red;line:red;text:red : <<include>> <br>
-                   Card ..> Sol                                  #red;line:red;text:red : <<extend>> <br>
-              @enduml <br>
-          </td>
-    </tr>
-  </tbody>
+                <img src=>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+                @enduml <br>
+            </td>
+        </tr>
+    </tbody>
 </table>
+
+
+
 
 
 
@@ -327,12 +253,12 @@ o	Observações.
 
  <thead style="width: 25%; border: 2px solid black;">
   <th style="width: 25%; border: 2px solid black;">
-    Caso de Uso: Solicitar Lanche <br>
-    Atores: Cliente <br>
-    Propósito: Registrar um pedido de alimento e/ou bebida. <br>
-    Descrição: O Cliente chega ao balcão de atendimento e solicita um pedido do cardápio e efetua o pagamento. <br>
-    Tipo: Primário, essencial. <br>
-    Referência (as funções básicas):  R1.1, R1.2, R1.3, R1.6, R1.8, R1.10, R1.11, R1.12
+    Caso de Uso:  <br>
+    Atores:  <br>
+    Propósito:  <br>
+    Descrição:  <br>
+    Tipo:  <br>
+    Referência (as funções básicas): 
     <br> 
     <br>
     Sequências Típicas de Eventos:
@@ -350,7 +276,7 @@ o	Observações.
       <tbody style="width: 25%; border: 2px solid black;">
           <tr>
               <td style="width: 25%; border: 2px solid black;">
-                  1 - Chegar no balcão para atendimento
+                  1 - 
               </td>
               <td style="width: 25%; border: 2px solid black;">
               _                             
@@ -358,18 +284,18 @@ o	Observações.
           </tr>
           <tr>
             <td style="width: 25%; border: 2px solid black;">
-              2 - Solicitar lanche do cardápio e, ou bebida
+              2 - 
             </td>
             <td style="width: 25%; border: 2px solid black;">
-              3 - Informar valor do pedido
+              3 - 
             </td>
          </tr>
          <tr>
             <td style="width: 25%; border: 2px solid black;">
-              4 - Pagar o pedido
+              4 - 
             </td>
             <td style="width: 25%; border: 2px solid black;">
-              5 - Fornecer recibo
+              5 - 
             </td>
         </tr>
         <tr>
@@ -379,7 +305,7 @@ o	Observações.
         </tr>
         <tr>
               <td style="width: 25%; border: 2px solid black;">
-                  6 - No passo 2 e 4 o cliente desiste do pedido.
+                  6 - 
               </td>
               <td style="width: 25%; border: 2px solid black;">
               _                             
@@ -387,7 +313,7 @@ o	Observações.
           </tr>
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-              7 - No passo 4 não consegue pagar
+              7 -
             </td>
             <td style="width: 25%; border: 2px solid black;">
               _                             
@@ -395,7 +321,7 @@ o	Observações.
         </tr>
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-              8 - No passo 2 não tem o lanche
+              8 - 
             </td>
             <td style="width: 25%; border: 2px solid black;">
               _                             
@@ -416,7 +342,7 @@ o	Observações.
     <tbody style="width: 25%; border: 2px solid black;">
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-                <img src=https://github.com/radamesp7/UnoEngenharia-I-2023/blob/main/AtividadesSelecionarLanche.png?raw=true align=middle>
+                <img src=>
             </td>
         </tr>
         <tr>
