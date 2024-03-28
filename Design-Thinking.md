@@ -105,7 +105,7 @@ height="85"/>
 <table style="background-color: #f0f0f0; border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
   <thead style="width: 25%; border: 2px solid black;">
     <td style="width: 25%; border: 2px solid black;">
-      <img src=https://github.com/thomegabi/ABEX_IV/blob/main/persona.png />
+      <img src=https://github.com/thomegabi/ABEX_IV/blob/main/ome.jpg />
     <td style="width:25%";
 </table>
 
