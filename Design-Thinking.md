@@ -102,11 +102,63 @@ height="85"/>
 
 # Persona + Mapa de empatia
 
-<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
+<table style="background-color: #f0f0f0; border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
   <thead style="width: 25%; border: 2px solid black;">
     <td style="width: 25%; border: 2px solid black;">
       <img src=https://github.com/thomegabi/ABEX_IV/blob/main/persona.png />
+    <td style="width:25%";
 </table>
 
+<div style="display: flex;">
+    <table style="margin-right: 20px;">
+<b>Nome:</b> Jailson <br>
+<b>Idade:</b> 49 <br>
+<b>Profissão:</b> Pedreiro <br>
+<b>Onde mora:</b> Interior <br>
+<b>Personalidade:</b> Trabalha duro e gosta de tomar um suco no final da tarde no bar e relaxar<br><br>
 
+       
+<tr>
+<td><b>O que pensa:</b><br>
+<ul class="asterisk-list">
+    <li>Para onde está indo todo o meu dinheiro?</li>
+    <li>Tanto imposto pra nada!</li>
+    <li>Adoraria saber pra onde vai todo esse imposto</li>
+</ul>
+</td>
+            <td><b>O que faz:</b><br>
+<ul class="asterisk-list">
+    <li> Procura respostas na internet mas não encotra </li>
+    <li> Quando encotra não entende nada que esta descrito </li>
+    <li> Se revolta por falta de transparência </li>
+</ul>
+</td>
+        </tr>
+        <tr>
+            <td><b> O que sente: </b><br>
+<ul class="asterisk-lsit">
+      <li> Frustração </li>
+      <li> Raiva </li>
+      <li> Angustia </li>
 
+</ul>
+</td>
+<td><b> Dificuldades: </b><br>
+<ul class="asterisk-lsit">
+      <li> Financeiras </li>
+      <li> Qualidade de vida maior </li>
+      <li> Pouco conhecimento sobre tecnologia </li>
+</ul>
+</td>
+        </tr>
+        <tr>
+            <td colspan ="2"><b>Necessidades: </b><br>
+<ul class="asterisk-lsit">
+      <li> Facilitação ao acesso de informações </li>
+      <li> Mais transparência dos conteúdos relacionados a distribuição de imposto </li>
+      <li> Uma aplicação simples e intuitiva que  forneça as informações sem muita burocracia ou formalidades desnecessárias</li>
+</ul>
+</td>
+        </tr>
+    </table>
+</div>
