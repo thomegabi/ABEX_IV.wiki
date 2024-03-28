@@ -111,28 +111,28 @@ height="85"/>
 
 <div style="display: flex;">
     <table style="margin-right: 20px;">
-<b>Nome:</b> Jailson <br>
-<b>Idade:</b> 49 <br>
-<b>Profissão:</b> Pedreiro <br>
-<b>Onde mora:</b> Interior <br>
-<b>Personalidade:</b> Trabalha duro e gosta de tomar um suco no final da tarde no bar e relaxar<br><br>
+      <b>Nome:</b> Jailson <br>
+      <b>Idade:</b> 49 <br>
+      <b>Profissão:</b> Pedreiro <br>
+      <b>Onde mora:</b> Interior <br>
+      <b>Personalidade:</b> Trabalha duro e gosta de tomar um suco no final da tarde no bar e relaxar<br><br>
 
        
 <tr>
-<td><b>O que pensa:</b><br>
-<ul class="asterisk-list">
-    <li>Para onde está indo todo o meu dinheiro?</li>
-    <li>Tanto imposto pra nada!</li>
-    <li>Adoraria saber pra onde vai todo esse imposto</li>
-</ul>
-</td>
-            <td><b>O que faz:</b><br>
-<ul class="asterisk-list">
-    <li> Procura respostas na internet mas não encotra </li>
-    <li> Quando encotra não entende nada que esta descrito </li>
-    <li> Se revolta por falta de transparência </li>
-</ul>
-</td>
+  <td><b>O que pensa:</b><br>
+    <ul class="asterisk-list">
+       <li>Para onde está indo todo o meu dinheiro?</li>
+       <li>Tanto imposto pra nada!</li>
+       <li>Adoraria saber pra onde vai todo esse imposto</li>
+    </ul>
+   </td>
+   <td><b>O que faz:</b><br>
+       <ul class="asterisk-list">
+         <li> Procura respostas na internet mas não encotra </li>
+         <li> Quando encotra não entende nada que esta descrito </li>
+         <li> Se revolta por falta de transparência </li>
+       </ul>
+    </td>
         </tr>
         <tr>
             <td><b> O que sente: </b><br>
