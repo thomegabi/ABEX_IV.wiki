@@ -102,15 +102,15 @@ height="85"/>
 
 # Persona + Mapa de empatia
 
-<table style="background-color: #f0f0f0; border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
-  <thead style="width: 25%; border: 2px solid black;">
-    <td style="width: 25%; border: 2px solid black;">
-      <img src="https://github.com/thomegabi/ABEX_IV/blob/main/ome.jpg" style="width: 150px; height: auto;" />
-    <td style="width:25%";
-</table>
 
 <div style="display: flex;">
-    <table style="margin-right: 20px;">
+<table style="margin-right: 20px; display: inline-block;">
+  <thead style="width: 25%; border: 2px solid black;">
+    <td style="width: 25%; border: 2px solid black;">
+      <img src="https://github.com/thomegabi/ABEX_IV/blob/main/ome.jpg"">
+    </td>
+</table>
+    <table style="display: inline-block">
       <b>Nome:</b> Jailson <br>
       <b>Idade:</b> 49 <br>
       <b>Profissão:</b> Pedreiro <br>
