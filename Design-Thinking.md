@@ -104,20 +104,22 @@ height="85"/>
 
 
 <div style="display: flex;">
-<table style="margin-right: 20px; display: inline-block;">
+<table style="margin-right: 20px; float: left;">
   <thead style="width: 25%; border: 2px solid black;">
     <td style="width: 25%; border: 2px solid black;">
-      <img src="https://github.com/thomegabi/ABEX_IV/blob/main/ome.jpg"">
+      <img src=https://github.com/thomegabi/ABEX_IV/blob/main/ome.jpg style="width: 100px; height: 50px; style = "width=300px, height=auto">
     </td>
 </table>
-    <table style="display: inline-block">
+    <table style="float: left">
+<tr>
+<td colspan="2">
       <b>Nome:</b> Jailson <br>
       <b>Idade:</b> 49 <br>
       <b>Profissão:</b> Pedreiro <br>
       <b>Onde mora:</b> Interior <br>
-      <b>Personalidade:</b> Trabalha duro e gosta de tomar um suco no final da tarde no bar e relaxar<br><br>
-
-       
+      <b>Personalidade:</b> Trabalha duro, gosta de tomar um suco de laranja no final da tarde no bar e relaxar<br><br>
+</td>
+</tr>
 <tr>
   <td><b>O que pensa:</b><br>
     <ul class="asterisk-list">
@@ -161,4 +163,5 @@ height="85"/>
 </td>
         </tr>
     </table>
+<div style = "clear both;"></div>
 </div>
