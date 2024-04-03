@@ -30,9 +30,6 @@ height="85"/>
 
 # 1. Introdução
 ## 1.1	Resumo do Projeto (Descrição textual)
-```diff
-- Um software voltado para que a sociedade consiga ter acesso de forma simples sobre para onde é enviado seus impostos.
-```
 
 **1.1.1 Descrição Textual.**
 
@@ -45,9 +42,7 @@ SOFTWARE DE FILTRAGEM DE INFORMAÇÃO - SFI/IFS. O sistema inicia quando o usuá
  Os objetivos estabelecidos para o SFI/IFS visam aprimorar diversos aspectos. O sistema procura trazer a informação ao usuário.
  
 ## 1.2	Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
-```diff
-- 
-```
+
 
 **Hardware necessário:**
 
