@@ -54,7 +54,12 @@ SOFTWARE DE FILTRAGEM DE INFORMAÇÃO - SFI/IFS. O sistema inicia quando o usuá
 
 
 **Desenvolvedor/es:**
+<ul class="asterisk-lsit">
+      <li> Gabriel Thomé </li>
+      <li> Rafael Vargas </li>
+      
 
+</ul>
 
 
 (O equipamento do cliente/usuário do sistema)
