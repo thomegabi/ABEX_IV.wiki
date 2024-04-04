@@ -1,4 +1,5 @@
-                        # EM PRODUÇÃO #               
+              
+          # EM PRODUÇÃO #               
 <tbody style=&quot;width: 25%; border: 2px solid black;>
 <tr>
 <td>
@@ -58,7 +59,7 @@ SOFTWARE DE FILTRAGEM DE INFORMAÇÃO - SFI/IFS. O sistema inicia quando o usuá
 
 
 (O equipamento do cliente/usuário do sistema)
-```diff
+```diff 
 - Descreve-se aqui uma primeira visão das tecnologias para operacionalização do sistema aos usuários.
 ```
 
@@ -88,9 +89,12 @@ Para o sistema de controle de lanches definido anteriormente, abaixo estão exem
 A plataforma de operação deve ser suficiente para atender a uma variedade de dispositivos, garantindo a acessibilidade e a usabilidade do sistema para o maior número possível de usuários.
 
 ## 1.4	Definições e siglas (quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
-```diff
-- Descreve-se aqui a definição de todas as siglas, abreviações e termos usados.
-```
+
+<b>Siglas:</b><br>
+<ul class="asterisk-lsit">
+      <li> SFI (Software de Filtragem de Informações) </li>
+      <li> IFS (Information Filter Software) </li>
+</ul>
 
 ## 1.5	Perspectiva do produto
 
@@ -124,10 +128,7 @@ No geral, o sistema deve fazer:
 *  R1.0 
 
 
-## 1.7	Características dos usuários (identificação da formação dos usuários para suas especialidades no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
-```diff
-- Descrevem-se aqui as principais características dos grupos de usuários esperados para o produto, tais como cargo ou função, permissão de acesso, frequência de uso, nível de instrução, proficiência no processo de negócio e proficiência em informática. 
-```
+## 1.7	Características dos usuários 
 
 ## Principais características dos grupos de usuários esperados:
 
@@ -143,26 +144,26 @@ No geral, o sistema deve fazer:
     <tbody style="width: 25%; border: 2px solid black;">
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-                Clientes:
+                Usuários:
             </td>
             <td style="width: 25%; border: 2px solid black;">
-                Os usuários finais que acessam o sistema para...
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-                Atendentes/Cozinheiro/as
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-                Os funcionários responsáveis por...
+                Os usuários finais que acessam o sistema para obter as informações desejadas, possuem nível bem baixo de acesso ao sistema, consistindo apenas na interface de usuário (UI)
             </td>
         </tr>
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-                Caixa(Gerentes)
+                Administradores (Devs):
             </td>
             <td style="width: 25%; border: 2px solid black;">
-                Os responsáveis pela supervisão e administração do sistema...
+                Os responsáveis pela supervisão, administração  e manutenção do sistema, possuem acesso total ao sistema e codigo fonte, possibilitando manutenção quando necessário
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+                Cliente (Força Tarefa):
+            </td>
+            <td style="width: 25%; border: 2px solid black;">
+                Os responsáveis pela supervisão do sistema juntamente com os administradores, possuem acesso restrito ao sistema, como uma ferramenta para contatar os devs caso necessário
             </td>
         </tr>
     </tbody>
@@ -173,6 +174,7 @@ No geral, o sistema deve fazer:
 ```diff
 - Descrevem-se aqui aspectos técnicos e gerenciais que possam limitar as opções dos desenvolvedores, tais como restrições legais.
 ```
+
 
 ## 1.9	Hipóteses de trabalho (Sistema operacional, versão de ferramentas de software, licenças de bibliotecas e de sub-sistemas)
 ```diff
