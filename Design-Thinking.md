@@ -29,14 +29,13 @@ height="85"/>
 
 # Definições de Insight
 
-* [Contexto](https://docs.google.com/presentation/d/1mtF2Fro_-i2PCuyGhBgX5uNKc-ZnEKyB72qQxBo5KGc/edit?usp=drive_link)
-* [Contexto](https://github.com/thomegabi/ABEX_IV/blob/main/persona.png)
+* [Contexto](https://github.com/thomegabi/ABEX_IV/blob/main/Contexto%20(insight).pdf)
 
-* [Mercado](https://docs.google.com/presentation/d/1CY2z-HU3nooRGzz4R5gXZFps_Q8kiQxgh0NFcyAGcPg/edit?usp=drive_link)
+* [Mercado](https://github.com/thomegabi/ABEX_IV/blob/main/Mercado%20(insight).pdf)
 
-* [Empatia](https://docs.google.com/presentation/d/16Ozf6a33YOeAx6c6LHd4OKyXAEBuNI5vsUbIC8oUWzs/edit?usp=drive_link)
+* [Empatia](https://github.com/thomegabi/ABEX_IV/blob/main/Empatia%20(insight).pdf)
 
-* [Observação](https://docs.google.com/presentation/d/1z5xSHhBVeUUjLgUYavDzU2QhtJ6Gx8pSw9azdDqjKMU/edit?usp=drive_link)
+* [Observação](https://github.com/thomegabi/ABEX_IV/blob/main/Observa%C3%A7%C3%A3o%20(insight).pdf)
 
 # Matriz de CSD
 
