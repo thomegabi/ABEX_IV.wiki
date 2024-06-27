@@ -17,15 +17,15 @@ height="85"/>
 
 
 # MAPA DE STAKEHOLDERS
-* <b> Cliente: </b> [Força Tarefa Cidadã](https://osbrasil.org.br/forcatarefa/)
+* <b> Cliente: </b> [Observatório de Chapecó](https://www.google.com/url?sa=i&url=https%3A%2F%2Fchapeco.osbrasil.org.br%2F&psig=AOvVaw2Rnw3WdKRsker3HMYnjNwU&ust=1719615458887000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCOCKvfbw_IYDFQAAAAAdAAAAABAD)
 
 * <b>Usuário Protótipo:</b> Cidadão 
 
-* <b>Ambiente Interno:</b> [Força Tarefa Cidadã](https://osbrasil.org.br/forcatarefa/) / [Observatório Social do Brasil Chapecó](https://chapeco.osbrasil.org.br)
+* <b>Ambiente Interno:</b> [Observatório de Chapecó](https://www.google.com/url?sa=i&url=https%3A%2F%2Fchapeco.osbrasil.org.br%2F&psig=AOvVaw2Rnw3WdKRsker3HMYnjNwU&ust=1719615458887000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCOCKvfbw_IYDFQAAAAAdAAAAABAD)
 
 * <b>Ambiente Externo:</b> Sociedade Geral
 
-* <b>Macroambiente:</b> Mercado
+* <b>Macroambiente:</b> Mercado Licitações
 
 
 
@@ -118,7 +118,7 @@ height="85"/>
       <b>Nome:</b> Jailson <br>
       <b>Idade:</b> 49 <br>
       <b>Profissão:</b> Pedreiro <br>
-      <b>Onde mora:</b> Interior <br>
+      <b>Onde mora:</b> Cidade Urbana <br>
       <b>Personalidade:</b> Trabalha duro, gosta de tomar um suco de laranja no final da tarde no bar e relaxar<br><br>
 </td>
 </tr>
@@ -132,8 +132,8 @@ height="85"/>
    </td>
    <td><b>O que faz:</b><br>
        <ul class="asterisk-list">
-         <li> Procura respostas na internet mas não encotra </li>
-         <li> Quando encotra não entende nada que esta descrito </li>
+         <li> Procura respostas na internet mas não encontra </li>
+         <li> Quando encontra não entende nada que esta descrito </li>
          <li> Se revolta por falta de transparência </li>
        </ul>
     </td>
@@ -159,7 +159,7 @@ height="85"/>
             <td colspan ="2"><b>Necessidades: </b><br>
 <ul class="asterisk-lsit">
       <li> Facilitação ao acesso de informações </li>
-      <li> Mais transparência dos conteúdos relacionados a distribuição de imposto </li>
+      <li> Mais transparência dos conteúdos relacionados a distribuição de imposto e como é usado nas licitações </li>
       <li> Uma aplicação simples e intuitiva que  forneça as informações sem muita burocracia ou formalidades desnecessárias</li>
 </ul>
 </td>
