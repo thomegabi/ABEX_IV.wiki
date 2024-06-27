@@ -4,7 +4,7 @@ Welcome Stranger
 <tr>
 <td>
 <img
-src=https://github.com/thomegabi/ABEX_IV/blob/main/BRASAO_UNO_AZUL.png align=right
+src=https://github.com/thomegabi/ABEX_IV/blob/master/Old_Proj/BRASAO_UNO_AZUL.png align=right
 width="70"
 height="85"/>
 </td>
